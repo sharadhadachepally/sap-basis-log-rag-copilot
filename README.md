@@ -24,3 +24,4 @@ SAP Error Log (ST22/SM21) ➔ Dense Vector Search (ChromaDB) ➔ Matched SAP Not
 3. Click any sample error log (or paste your own ST22/SM21 log) and click Diagnose Issue.
 
 📸 Live Demo Output
+![Demo](Demo.png)
